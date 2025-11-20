@@ -13,6 +13,7 @@ ExternalProject_Add(googlebenchmark
   CMAKE_ARGS -DBENCHMARK_DOWNLOAD_DEPENDENCIES=ON
              -DCMAKE_BUILD_TYPE=Release
              -DCMAKE_INSTALL_PREFIX=${CMAKE_BINARY_DIR}/googlebench
+             -DCMAKE_INSTALL_LIBDIR=lib
              -DBENCHMARK_ENABLE_GTEST_TESTS=OFF
 )
 include_directories(${CMAKE_BINARY_DIR}/googlebench/include)
